@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier Al Itqan</title>
+<meta name="claude:search" content="Online store for Atelier Al Itqan in Arabic and French: wood stoves, wrought iron, flowers and moto accessories, with cart and WhatsApp ordering.">
+<meta name="description" content="Atelier Al Itqan : poêles à bois, fer forgé, fleurs et accessoires moto. Commande via WhatsApp.">
+<meta property="og:title" content="Atelier Al Itqan">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1f4d'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23f99d07'%3EAI%3C/text%3E%3C/svg%3E">
+<style>
+:root{--navy:#0b1f4d;--blue:#0a6fb8;--teal:#0d7f95;--orange:#f99d07;--green:#22b358;--bg:#f4f6fc;--card:#fff;--line:#e3e7f2;--muted:#666f85}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--navy);font:14px/1.4 "Segoe UI",Roboto,"Noto Sans Arabic",Arial,sans-serif}
+[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+#app{max-width:600px;margin:0 auto;padding-bottom:90px}
+header{display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--card);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.ic{width:34px;height:34px;display:grid;place-items:center;position:relative;flex:none}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.brand{flex:1;min-width:0;cursor:pointer}.brand b{display:block;font-size:16px;letter-spacing:.5px;white-space:nowrap}.brand small{font-size:8.5px;color:var(--teal);font-weight:700;letter-spacing:.8px}.brand img{max-height:40px;display:block}
+.lang{display:flex;border:1px solid var(--blue);border-radius:8px;overflow:hidden;flex:none;direction:ltr}
+.lang button{padding:6px 8px;font-weight:700}.lang button.on{background:var(--orange);color:#fff}
+#count{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:10px;font-weight:700;border-radius:9px;min-width:16px;text-align:center}
+nav{background:var(--card);border-top:1px solid var(--line)}nav button{display:block;width:100%;text-align:start;padding:12px 16px;border-bottom:1px solid var(--line)}
+#search{width:calc(100% - 32px);margin:10px 16px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card)}
+.hero{position:relative;min-height:230px;padding:30px 24px;color:#fff;background:linear-gradient(100deg,#08152f 45%,#5a2a12);background-size:cover;background-position:center;overflow:hidden}
+.hero h1{font-size:27px;line-height:1.25;max-width:62%}.hero h1 span{display:block;color:#7fb8ff;font-size:20px}
+.hero p{font-size:11px;margin:10px 0 14px;max-width:62%}.hero .pic{position:absolute;inset-inline-end:12px;bottom:14px;width:34%;max-width:190px;border-radius:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:8px;padding:10px 14px;font-weight:700;background:var(--blue);color:#fff}
+.inline{display:inline-flex}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:18px 16px 10px}.head h2{font-size:18px}.head button{color:var(--teal);font-weight:600}
+.cats{display:flex;gap:28px;padding:0 24px}.cats button{text-align:center}.cats img{width:78px;height:78px;border-radius:50%;object-fit:contain;background:var(--card);border:1px solid var(--line);display:block;margin-bottom:6px}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:40%;gap:8px;overflow-x:auto;padding:0 16px 6px;scroll-snap-type:x mandatory;scroll-padding-inline:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;scroll-snap-align:start}
+.card>img{width:100%;height:135px;object-fit:contain}.card h3{font-size:13px;flex:1}
+.stars{color:var(--orange);letter-spacing:1px}.price{color:var(--teal);font-weight:800;font-size:15px}
+.acts{display:flex;gap:4px;width:100%}.acts .btn{flex:1;min-width:0;padding:8px 3px;font-size:10px}.acts .buy{background:var(--orange)}.acts svg{width:16px;height:16px;flex:none}
+.offer{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:22px 20px;color:#fff;background:linear-gradient(110deg,#0c2a57,#3a2340 70%,#7a3a10);background-size:cover;background-position:center}
+.offer p{font-size:12px;margin:4px 0 12px}.offer .btn{background:none;border:1px solid #fff}.offer strong{font-size:40px;color:var(--orange);direction:ltr}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:18px 8px;font-weight:600;font-size:12px}
+.trust div+div{border-inline-start:1px solid var(--line)}.trust svg{width:30px;height:30px;display:block;margin:0 auto 6px}
+footer{text-align:center;padding:14px;border-top:1px solid var(--line)}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:0 16px 14px}.filters button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 16px;white-space:nowrap}.filters button.on{background:var(--navy);color:#fff}
+select{margin:0 16px 12px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--navy);font:inherit}
+.item{display:flex;gap:12px;margin:0 16px 10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.item>img{width:90px;height:100px;object-fit:contain;flex:none}.item>div{flex:1;min-width:0}
+.line{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qty{display:flex;border:1px solid var(--line);border-radius:6px;direction:ltr}.qty button,.qty span{width:34px;height:32px;display:grid;place-items:center}
+.del{color:#c8233f}.sum{margin:0 16px;background:var(--card);border-radius:10px;padding:16px;display:grid;gap:10px}.free{color:var(--green);font-weight:700}.total{font-size:22px;font-weight:800;border-top:1px dashed var(--line);padding-top:10px}
+.stack{display:grid;gap:8px;padding:14px 16px}.wa{background:var(--green)}.ghost{background:var(--card);color:var(--navy);border:1px solid var(--blue)}
+form input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+#fab{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));inset-inline-end:16px;width:54px;height:54px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 4px 12px #0004;z-index:6}
+#fab svg{width:30px;height:30px}
+#toast{position:fixed;left:16px;right:16px;bottom:80px;max-width:400px;margin:auto;background:var(--navy);color:#fff;padding:12px;border-radius:10px;text-align:center;z-index:7}
+svg .f{fill:currentColor;fill-opacity:.18}svg .s{fill:currentColor;stroke:none}
+.ic{border-radius:11px;background:#eef3fb}
+.trust svg{width:52px;height:52px;padding:11px;border-radius:16px;background:linear-gradient(145deg,#e4efff,#fff);color:var(--blue);box-shadow:0 4px 10px #0a6fb826;margin-bottom:8px}
+.filters button{display:flex;align-items:center;gap:6px}.filters svg{width:18px;height:18px;flex:none}
+.cats button span{display:flex;align-items:center;justify-content:center;gap:4px}.cats svg{width:16px;height:16px;color:var(--blue)}
+#fab svg{width:32px;height:32px}
+
+.card>img,.card h3{cursor:pointer}
+.detail{margin:0 16px;background:var(--card);border-radius:14px;padding:16px;text-align:center;display:grid;gap:10px}.detail>img{width:100%;height:300px;object-fit:contain}
+.detail .buy{background:var(--orange)}
+.brand{direction:ltr;overflow:hidden}.brand b{font-size:clamp(12px,3.9vw,16px)}.brand small{white-space:nowrap;font-size:clamp(6.5px,2vw,8.5px)}html[dir=rtl] .brand{text-align:right}header{gap:6px;padding-inline:12px}
+.back{color:var(--teal);font-weight:700;padding:14px 16px}
+@media(min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.row{grid-auto-columns:28%}}
+
+
+
+.head h2 i{font-style:normal;color:var(--teal)}
+.row.four{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:0 10px;overflow:visible}
+.four .card{padding:5px 3px}.four .card>img{height:88px}.four .card h3{font-size:10px}.four .stars{font-size:9px;letter-spacing:0}.four .price{font-size:11px}.four .btn{padding:6px 0;width:100%}
+.four .rate{display:grid}
+.full .rate{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px}.full .stars{font-size:11px;letter-spacing:0}.full .price{font-size:13px}
+.full .acts .btn{padding:6px 2px;gap:3px;font-size:clamp(7.5px,2.3vw,10px);line-height:1.15;min-height:32px}.full .acts svg{width:12px;height:12px}
+.head.big{justify-content:flex-start}.head.big h2{font-size:clamp(19px,6vw,25px);margin-inline-end:auto}.head.big svg{flex:none}
+.bk{font-size:26px;line-height:1;color:var(--teal)}
+.top{display:flex;justify-content:space-between;padding:12px 16px;background:var(--card);font-size:22px}
+.ic .badge{position:absolute;top:0;right:0;background:var(--orange);color:#fff;font-size:10px;border-radius:9px;min-width:16px}
+@media(min-width:560px){.full .acts .btn{font-size:10px}}
+.bn{position:relative;direction:ltr;background:#08152f;container-type:inline-size}.bn>img{display:block;width:100%;height:auto}
+.bt{position:absolute;top:0;bottom:0;right:4cqw;width:47cqw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#fff}
+.bn.fr>img{transform:scaleX(-1)}.bn.fr .bt{right:auto;left:4cqw}
+.bt h1{font-size:6.2cqw;line-height:1.3;white-space:nowrap}.bt h1 span{display:block;color:#5aa9ff;font-size:5.4cqw}.bt[dir=ltr] h1 span{font-size:4.6cqw}
+.bt p{font-size:3.1cqw;margin:1.5cqw 0 3cqw}.bt button{background:var(--blue);color:#fff;font-weight:700;font-size:3.4cqw;padding:2cqw 4cqw;border-radius:1.6cqw}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+ <button class="ic" id="menuB" aria-label="Menu"></button>
+ <div class="brand" data-go="home"><img id="logo" alt="Atelier Al Itqan" hidden><span id="logoText"><b>ATELIER AL ITQAN</b><small>FERRONNERIE • MÉTALLERIE</small></span></div>
+ <div class="lang"><button data-lang="ar">AR</button><button data-lang="fr">FR</button></div>
+ <button class="ic" id="searchB" aria-label="Recherche"></button>
+ <button class="ic" data-go="cart" aria-label="Panier"><span id="cartI"></span><span id="count"></span></button>
+</header>
+<nav id="menu" hidden></nav>
+<input id="search" type="search" hidden>
+<main id="view"></main>
+</div>
+<button id="fab" aria-label="WhatsApp"></button>
+<div id="toast" hidden></div>
+<script>
+// ====== عدّل هنا ======
+const CONFIG = {
+  whatsapp: "212614727056",   // رقم الواتساب بالصيغة الدولية، مثال: "2126XXXXXXXX"
+  logo: "",       // مثال: "images/logo.png"
+  offer: ""       // مثال: "images/offer.jpg"
+};
+const PRODUCTS = [
+ {id:"grand",cat:"heat",price:3500,img:"poele-grand",fr:"Grand poêle à bois",ar:"فران حطب كبير"},
+ {id:"petit",cat:"heat",price:900,img:"poele-petit",fr:"Petit poêle à bois",ar:"فران حطب صغير"},
+ {id:"table",cat:"heat",price:200,img:"table",fr:"Table en fer forgé",ar:"طابلة من الحديد المطروق"},
+ {id:"rose",cat:"flowers",price:10,img:"rose",fr:"Rose Sultan",ar:"وردة السلطان"},
+ {id:"bouquet",cat:"flowers",price:110,img:"bouquet",fr:"Bouquet 11 roses",ar:"باقة 11 وردة"},
+ {id:"moto",cat:"moto",price:70,img:"moto",fr:"Lycats moto noir",ar:"ليكات الموطور أسود"}
+];
+// ======================
+const T={
+fr:{back:"← Retour aux produits",info:"Demander des infos",more:"Autres produits",bad:"Numéro de téléphone invalide",home:"Accueil",all:"Tous les produits",cart:"Panier",t1:"Le chauffage",t2:"au bois authentique",sub:"Chauffage • Fleurs • Moto",shop:"Acheter",cats:"Catégories",prods:"Produits",see:"Tout voir",heat:"Chauffage",flowers:"Fleurs",moto:"Moto",offers:"Offres spéciales",offerT:"Jusqu’à -30% sur le chauffage au bois",offerB:"Voir les offres",sel:"sur une sélection",q:"Artisanat de qualité",d:"Livraison rapide",g:"Qualité garantie",buy:"Acheter maintenant",add:"Ajouter au panier",added:"Ajouté au panier",n:"produits",pop:"Les plus populaires",up:"Prix croissant",down:"Prix décroissant",tout:"Tout",sub2:"Sous-total",ship:"Livraison",free:"Gratuite",total:"Total",wa:"Commander via WhatsApp",order:"Commander",cont:"Continuer mes achats",empty:"Votre panier est vide",none:"Aucun produit trouvé",search:"Rechercher un produit",name:"Nom complet",phone:"Téléphone",city:"Ville",addr:"Adresse",send:"Envoyer la commande sur WhatsApp",nonum:"Le numéro WhatsApp n’est pas encore configuré",hello:"Bonjour, je souhaite commander :",ask:"Bonjour Atelier Al Itqan"},
+ar:{back:"→ رجوع للمنتجات",info:"سول على هاد المنتج",more:"منتجات أخرى",bad:"رقم الهاتف ماشي صحيح",home:"الرئيسية",all:"جميع المنتجات",cart:"السلة",t1:"التدفئة",t2:"بالحطب الأصيلة",sub:"التدفئة • الورود • الموطور",shop:"اشتري",cats:"الأقسام",prods:"المنتجات",see:"عرض الكل",heat:"التدفئة",flowers:"الورود",moto:"الموطور",offers:"عروض خاصة",offerT:"تخفيضات حتى 30% على التدفئة بالحطب",offerB:"شوف العروض",sel:"على منتجات مختارة",q:"صناعة ذات جودة",d:"توصيل سريع",g:"جودة مضمونة",buy:"اشتري دابا",add:"أضف للسلة",added:"تزاد للسلة",n:"منتجات",pop:"الأكثر طلبا",up:"الثمن من الأرخص",down:"الثمن من الأغلى",tout:"الكل",sub2:"المجموع الفرعي",ship:"التوصيل",free:"مجاني",total:"المجموع",wa:"اطلب عبر واتساب",order:"اطلب",cont:"كمل التسوق",empty:"السلة خاوية",none:"ما لقينا حتى منتج",search:"قلب على منتج",name:"الاسم الكامل",phone:"الهاتف",city:"المدينة",addr:"العنوان",send:"صيفط الطلب فالواتساب",nonum:"رقم الواتساب مازال ما تزادش",hello:"السلام عليكم، بغيت نطلب:",ask:"السلام عليكم أتيليي الإتقان"}};
+const P={
+menu:'<path d="M4 7h16M4 12h11M4 17h16"/>',
+search:'<circle class="f" cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
+cart:'<path class="f" d="M6 7h14.5l-1.8 7.2a2 2 0 0 1-1.9 1.5H9.3a2 2 0 0 1-2-1.6z"/><path d="M2.5 3.5h2.3a1 1 0 0 1 1 .8L6 7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/>',
+wa:'<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path class="s" d="M8.6 7.8c.5-.5 1.2-.4 1.500.2l.9 2-.8 1c.8 1.6 2 2.800 3.600 3.500l.9-1 2 .9c.5.3.5 1 .1 1.500-.7 1-2 1.300-3.300.9-3-.9-5.200-3.200-5.900-5.800-.2-1.200.3-2.400 1-3.200z"/>',
+trash:'<path class="f" d="M6 7h12l-.9 12.2a2 2 0 0 1-2 1.8H8.9a2 2 0 0 1-2-1.8z"/><path d="M4 7h16M9 7V5a1.500 1.500 0 0 1 1.500-1.500h3A1.500 1.500 0 0 1 15 5v2M10 11v6M14 11v6"/>',
+bag:'<path class="f" d="M5 8h14l-1 11.500a1.600 1.600 0 0 1-1.600 1.500H7.6A1.6 1.600 0 0 1 6 19.500z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/>',
+bolt:'<path class="f" d="M13 2.500 5 13.500h6l-1 8 9-12h-6.500z"/>',
+grid:'<rect class="f" x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect class="f" x="13.5" y="13.5" width="7" height="7" rx="2"/>',
+heat:'<path class="f" d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2.500 1.200-4 2.500-5 0 2 .8 3 2 3.300C9.500 9 10 5.500 12 3z"/>',
+flowers:'<path class="f" d="M7 4.500 9.500 7 12 3.500 14.500 7 17 4.500V9a5 5 0 0 1-10 0z"/><path d="M12 14v7M12 19c-3 0-5-1.500-5.500-4 3 0 5 1.500 5.500 4zM12 19c3 0 5-1.500 5.500-4-3 0-5 1.500-5.500 4z"/>',
+moto:'<circle class="f" cx="5.5" cy="16.5" r="3.5"/><circle class="f" cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.500 9 11h6l3.500 5.500M9 11l3 5.500h3M15 11l-1.500-5H17M7 9h4"/>',
+tool:'<path class="f" d="M7 6h14v2.500c-3.500 0-5.500 1.500-5.500 4V14h1.5l1.500 4H6l1.500-4H9v-1.500C9 10 6 9 2.500 8.500V7H7z"/><path d="M6 21h12.500"/>',
+truck:'<path class="f" d="M2.500 6.500a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1V17h-12z"/><path d="M14.500 9.500H18l3.500 4V17h-2M9 17h6"/><circle cx="7" cy="17.500" r="2"/><circle cx="17.500" cy="17.500" r="2"/>',
+shield:'<path class="f" d="M12 2.800 19.500 6v5.500c0 4.800-3 8.200-7.500 9.700-4.500-1.500-7.500-4.900-7.500-9.700V6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/>'};
+const ico=n=>`<svg viewBox="0 0 24 24">${P[n]}</svg>`;
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let lang=store.get("lang","fr"),cart=store.get("cart",{}),page="home",cat="all",sort="pop",query="",t=T[lang],pid="";
+const src=p=>`images/${p.img}.jpg`, byId=id=>PRODUCTS.find(p=>p.id===id);
+const esc=v=>String(v??"").replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+const money=n=>`<span dir="ltr">${n.toLocaleString("en-US")} MAD</span>`;
+const items=()=>Object.entries(cart).filter(([id])=>byId(id)).map(([id,q])=>({...byId(id),q}));
+const total=()=>items().reduce((s,i)=>s+i.price*i.q,0);
+function card(p,full){const name=p.id==="grand"&&lang==="fr"?`<span dir="rtl">${p.ar}</span><br>${p.fr}`:p[lang];return `<article class="card ${full?"full":""}"><img src="${src(p)}" alt="${p[lang]}" data-view="${p.id}"><h3 data-view="${p.id}">${name}</h3><div class="rate"><span class="stars">★★★★★</span><span class="price">${money(p.price)}</span></div><div class="acts">${full?`<button class="btn buy" data-buy="${p.id}">${ico("bolt")}${t.buy}</button><button class="btn" data-add="${p.id}">${ico("cart")}${t.add}</button>`:`<button class="btn" data-add="${p.id}" aria-label="${t.add}">${ico("cart")}</button>`}</div></article>`}
+const head=(h,extra)=>`<div class="head"><h2>${h}</h2>${extra}</div>`;
+const see=()=>`<button data-cat="all">${t.see} ›</button>`;
+const title=(h,extra)=>{const n=items().reduce((a,i)=>a+i.q,0);return `<div class="head big"><button class="bk" data-go="home" aria-label="${t.home}">‹</button><h2>${h}</h2>${extra}${n?`<button class="ic" data-go="cart" aria-label="${t.cart}">${ico("cart")}<b class="badge">${n}</b></button>`:""}</div>`};
+const views={
+product(){const p=byId(pid);return `<button class="back" data-cat="all">${t.back}</button><div class="detail"><img src="${src(p)}" alt="${p[lang]}"><h2>${p[lang]}</h2><p>${t[p.cat]}</p><div class="price">${money(p.price)}</div><button class="btn buy" data-buy="${p.id}">${ico("bolt")}${t.buy}</button><button class="btn" data-add="${p.id}">${ico("cart")}${t.add}</button><button class="btn ghost" data-ask="${p.id}">${ico("wa")}${t.info}</button></div>${head(t.more,"")}<div class="row">${PRODUCTS.filter(x=>x.id!==p.id&&x.cat===p.cat).concat(PRODUCTS.filter(x=>x.cat!==p.cat)).slice(0,4).map(x=>card(x)).join("")}</div>`},
+home(){return `<section class="bn ${lang}"><img src="images/hero.jpg" alt=""><div class="bt" dir="${lang==="ar"?"rtl":"ltr"}">${lang==="ar"?`<h1>التدفئة بالحطب<span>أصيلة</span></h1><p>فران كبير • ورد • موطور</p><button data-cat="heat">اشتري الآن ←</button>`:`<h1>Le chauffage<span>au bois authentique</span></h1><p>Grand poêle • Fleurs • Moto</p><button data-cat="heat">Acheter maintenant →</button>`}</div></section>
+${head(`<i>‹</i> ${t.cats}`,see())}<div class="cats">${[["heat","poele-grand"],["flowers","bouquet"],["moto","moto"]].map(([c,i])=>`<button data-cat="${c}"><img src="images/${i}.jpg" alt=""><span>${ico(c)}${t[c]}</span></button>`).join("")}</div>
+${head(`<i>‹</i> ${t.prods}`,see())}<div class="row four">${["grand","bouquet","petit","moto"].map(id=>card(byId(id))).join("")}</div>
+<section class="offer" ${CONFIG.offer?`style="background-image:url('${CONFIG.offer}')"`:""}><div><h2>${t.offers}</h2><p>${t.offerT}</p><button class="btn inline" data-cat="heat">${t.offerB}</button></div><div><strong>-30%</strong><p>${t.sel}</p></div></section>
+<div class="trust"><div>${ico("tool")}${t.q}</div><div>${ico("truck")}${t.d}</div><div>${ico("shield")}${t.g}</div></div><footer>© ${new Date().getFullYear()} Atelier Al Itqan</footer>`},
+shop(){let l=PRODUCTS.filter(p=>(cat==="all"||p.cat===cat)&&(p.fr+" "+p.ar).toLowerCase().includes(query));if(sort!=="pop")l=[...l].sort((a,b)=>sort==="up"?a.price-b.price:b.price-a.price);
+return title(t.all,`<span>${l.length} ${t.n}</span>${ico("grid")}`)+`<select id="sort">${["pop","up","down"].map(s=>`<option value="${s}" ${s===sort?"selected":""}>${t[s]}</option>`).join("")}</select><div class="filters">${["all","heat","flowers","moto"].map(c=>`<button class="${c===cat?"on":""}" data-cat="${c}">${ico(c==="all"?"grid":c)}${t[c==="all"?"tout":c]}</button>`).join("")}</div><div class="grid">${l.map(p=>card(p,1)).join("")}</div>${l.length?"":`<p class="head">${t.none}</p>`}`},
+cart(){const l=items();if(!l.length)return head(t.cart,"")+`<div class="stack"><p>${t.empty}</p><button class="btn" data-cat="all">${t.cont}</button></div>`;
+return `<div class="top"><button class="ic" data-go="home" aria-label="${t.home}">‹</button><span class="ic">${ico("cart")}</span></div>`+`<div class="head big"><h2>${t.cart}</h2><span>${l.reduce((s,i)=>s+i.q,0)} ${t.n}</span></div>`+l.map(i=>`<div class="item"><img src="${src(i)}" alt=""><div><div class="line"><b>${i[lang]}</b><button class="ic del" data-del="${i.id}" aria-label="X">${ico("trash")}</button></div><p>${t[i.cat]}</p><div class="line"><div class="qty"><button data-q="${i.id}" data-d="-1">−</button><span>${i.q}</span><button data-q="${i.id}" data-d="1">+</button></div><b class="price">${money(i.price*i.q)}</b></div></div></div>`).join("")+
+`<div class="sum"><div class="line"><span>${t.sub2}</span>${money(total())}</div><div class="line"><span>${t.ship}</span><span class="free">${t.free}</span></div><div class="line total"><span>${t.total}</span>${money(total())}</div></div><div class="stack"><button class="btn wa" data-wa>${ico("wa")}${t.wa}</button><button class="btn" data-go="checkout">${ico("bag")}${t.order}</button><button class="btn ghost" data-cat="all">${t.cont}</button></div>`},
+checkout(){if(!items().length)return views.cart();return head(t.order,money(total()))+`<form class="stack" id="form">${["name","phone","city","addr"].map(f=>`<input id="f-${f}" name="${f}" type="${f==="phone"?"tel":"text"}" placeholder="${t[f]}" required value="${esc(store.get("client",{})[f])}" autocomplete="${{name:"name",phone:"tel",city:"address-level2",addr:"street-address"}[f]}">`).join("")}<button class="btn wa">${t.send}</button></form>`}
+};
+function chrome(){t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("on",b.dataset.lang===lang));
+$("#menu").innerHTML=`<button data-go="home">${t.home}</button><button data-cat="all">${t.all}</button><button data-go="cart">${t.cart}</button>`;$("#search").placeholder=t.search}
+function render(){$("header").hidden=page==="shop"||page==="cart";$("#fab").hidden=page!=="home"&&page!=="product";$("#view").innerHTML=views[page]();const n=items().reduce((s,i)=>s+i.q,0);$("#count").textContent=n;$("#count").hidden=!n}
+function show(p){page=p;$("#menu").hidden=true;if(p!=="shop"){$("#search").hidden=true;query="";$("#search").value=""}render();scrollTo(0,0)}
+function go(p){const h=p==="product"?"p-"+pid:p;if(location.hash!=="#"+h){try{history.pushState(null,"","#"+h)}catch{}}show(p)}
+function route(){const h=location.hash.slice(1);if(h.startsWith("p-")&&byId(h.slice(2))){pid=h.slice(2);show("product")}else show(views[h]&&h!=="product"?h:"home")}
+addEventListener("popstate",route);
+function toast(m){const e=$("#toast");e.textContent=m;e.hidden=false;clearTimeout(e.t);e.t=setTimeout(()=>e.hidden=true,2000)}
+function whatsapp(msg){if(!CONFIG.whatsapp)return toast(t.nonum);const a=document.createElement("a");a.href=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;a.target="_blank";a.rel="noopener";document.body.append(a);a.click();a.remove()}
+const orderText=()=>t.hello+"\n"+items().map(i=>`• ${i.q} × ${i[lang]} = ${i.price*i.q} MAD`).join("\n")+`\n${t.total}: ${total()} MAD`;
+function save(){store.set("cart",cart)}
+document.addEventListener("click",e=>{const b=e.target.closest("button,.brand,[data-view]");if(!b)return;const d=b.dataset;
+if(b.id==="menuB")$("#menu").hidden=!$("#menu").hidden;
+else if(b.id==="searchB"){go("shop");cat="all";render();$("#search").hidden=false;$("#search").focus()}
+else if(b.id==="fab")whatsapp(t.ask);
+else if(d.view){pid=d.view;go("product")}
+else if(d.ask)whatsapp(t.ask+"\n"+byId(d.ask)[lang]+" - "+byId(d.ask).price+" MAD");
+else if(d.lang){lang=d.lang;store.set("lang",lang);chrome();render()}
+else if(d.cat){cat=d.cat;go("shop")}
+else if(d.go)go(d.go);
+else if(d.add||d.buy){const id=d.add||d.buy;cart[id]=(cart[id]||0)+1;save();if(d.buy)go("checkout");else{render();toast(t.added)}}
+else if(d.q){cart[d.q]=Math.max(1,cart[d.q]+ +d.d);save();render()}
+else if(d.del){delete cart[d.del];save();render()}
+else if("wa" in d)go("checkout")});
+document.addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.target);if(!/^\+?\d{9,15}$/.test(String(f.get("phone")).replace(/[\s.-]/g,"")))return toast(t.bad);store.set("client",Object.fromEntries(f));whatsapp(orderText()+"\n\n"+["name","phone","city","addr"].map(k=>`${t[k]}: ${f.get(k)}`).join("\n"))});
+document.addEventListener("change",e=>{if(e.target.id==="sort"){sort=e.target.value;render()}});
+$("#search").addEventListener("input",e=>{query=e.target.value.toLowerCase().trim();render()});
+$("#menuB").innerHTML=ico("menu");$("#searchB").innerHTML=ico("search");$("#cartI").innerHTML=ico("cart");$("#fab").innerHTML=ico("wa");
+if(CONFIG.logo){$("#logo").src=CONFIG.logo;$("#logo").hidden=false;$("#logoText").hidden=true}
+chrome();route();
+</script>
+</body>
+</html>
